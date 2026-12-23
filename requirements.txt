@@ -13,4 +13,3 @@ chromadb
 pypdf
 sentence-transformers
 sqlalchemy
-google-genaigit status
